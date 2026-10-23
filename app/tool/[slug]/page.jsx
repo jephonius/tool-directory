@@ -11,7 +11,7 @@ export async function generateMetadata({ params }) {
   if (!tool) return {};
   return {
     title: `${tool.name}: Features & Pricing (2026)`,
-    description: tool.metaDescription,
+    description: `${tool.name} pricing, features and trade-offs. ${tool.pricingSummary}. See who it suits and how it compares to alternatives.`,
   };
 }
 
